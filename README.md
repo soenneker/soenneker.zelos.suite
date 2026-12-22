@@ -39,7 +39,7 @@ Zelos is a lightweight, embedded data store for .NET applications. It leverages 
 
 - **ZelosContainer:**
   - Represents an in-memory container for key/value pairs (stored as JSON).
-  - Handles adding, updating, and deleting items, marking itself as ìdirtyî for periodic saves.
+  - Handles adding, updating, and deleting items, marking itself as ‚Äúdirty‚Äù for periodic saves.
   
 - **IZelosContainerUtil:**
   - **Usage:** Retrieves containers by combining the database file path and container name.
