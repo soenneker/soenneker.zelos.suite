@@ -46,7 +46,7 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.Zelos.Repository" Version="11.0.1263" />
+        <PackageReference Include="Soenneker.Zelos.Repository" Version="11.0.1267" />
     </ItemGroup>
     <ItemGroup>
     </ItemGroup>
